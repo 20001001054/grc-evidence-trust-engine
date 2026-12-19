@@ -9,7 +9,7 @@ and critical discussion are in progress.
 | 2. Background & literature review | Audit evidence quality, information quality, continuous auditing, GRC automation, explainable decision support, NLP relevance and contradiction, provenance | `docs/02_literature_review_plan.md` (your matrix) |
 | 3. Requirements | Users, FRs, NFRs, issue taxonomy | `docs/03_requirements_traceability.md`, `config/issue_taxonomy.yaml` |
 | 4. Design | Architecture, check order, trust model and scoring, data model, design decisions, threat model | `docs/04_architecture.md`, `docs/04b_threat_model.md`, `engine/scoring.py` |
-| 5. Implementation | Ingestion and location-preserving extraction; date handling and ambiguity; rules; consistency checks and false-positive guards; relevance; reviewer workflow and decision carry-over; audit trail | `src/trust_engine/**`, `tests/` (50 tests) |
+| 5. Implementation | Ingestion and location-preserving extraction; date handling and ambiguity; rules; consistency checks and false-positive guards; relevance; reviewer workflow and decision carry-over; audit trail | `src/trust_engine/**`, `tests/` (52 tests) |
 | 6. Dataset & evaluation method | Scenario families, rubric, dev/holdout/stress split, baseline, metrics, threats to validity | `docs/05_labelling_guide.md`, `scripts/build_dataset.py`, `src/trust_engine/evaluation.py` |
 | 7. Results | Headline table, per-type table, ablation, stress results | `docs/06_evaluation_report.md`, `reports/evaluation/*` |
 | 8. Discussion | RQ answers; why holdout is optimistic; vocabulary brittleness; NLP precision trade-off; the score as a triage aid | `docs/06_evaluation_report.md` §4–6 |

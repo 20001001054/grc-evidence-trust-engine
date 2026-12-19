@@ -17,7 +17,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from trust_engine import audit, controls, db, settings  # noqa: E402
+from trust_engine import audit, controls, db, demo, settings  # noqa: E402
 from trust_engine.engine.model import SEVERITY_RANK  # noqa: E402
 from trust_engine.engine.runner import (  # noqa: E402
     assess_control, current_findings, decisions_for, latest_assessment, record_decision,
@@ -143,6 +143,7 @@ def get_conn():
     conn = db.connect()
     db.init_db(conn)
     controls.sync_catalogue(conn)
+    demo.autoseed_if_empty(conn)  # a fresh, empty install (e.g. a hosted demo) starts with sample evidence
     return conn
 
 

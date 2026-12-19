@@ -31,11 +31,19 @@ compliance.**
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/seed_demo.py          # optional demo data
 .venv/bin/streamlit run app/streamlit_app.py   # http://localhost:8501
 ```
-Tests: `.venv/bin/python -m pytest -q` (50 tests). Exact versions used for the reported results: `requirements-lock.txt`.
+On first start with an empty database, the app loads the synthetic sample evidence and assesses it, so the
+dashboard is never blank. Set `TRUST_ENGINE_AUTOSEED=0` to start empty instead.
+
+Tests: `.venv/bin/python -m pytest -q` (52 tests). Exact versions used for the reported results: `requirements-lock.txt`.
 Evaluation: see `docs/06_evaluation_report.md` §8.
+
+## Deploying
+The app is a long-running Streamlit server, so it needs a host that keeps a process running. Serverless hosts
+such as Vercel won't work. On **Streamlit Community Cloud**, deploy this repo with branch `main` and main file
+`app/streamlit_app.py`. Uploaded files and decisions are lost when the host restarts, which is fine for a demo:
+use synthetic evidence only.
 
 ## Results at a glance
 The **stress** set is the realistic estimate: new seeds, plus column headers and labels reworded in ways the
