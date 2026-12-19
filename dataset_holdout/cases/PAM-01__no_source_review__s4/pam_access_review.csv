@@ -1,0 +1,5 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.tom0,Domain Admin,AD,S. Novak,R. Patel,2026-09-24,retain
+adm.rui1,Domain Admin,AD,S. Novak,R. Patel,2026-09-24,retain
+adm.dara2,Global Admin,Entra ID,S. Novak,R. Patel,2026-09-24,retain
+adm.omar3,Domain Admin,AD,S. Novak,R. Patel,2026-09-24,retain

@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewed by: R. Patel
+Authorised by: S. Novak
+Review date: 2026-03-28
+Population: 5 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.tom0, adm.tom1, adm.gus2, adm.dara3, adm.tom4

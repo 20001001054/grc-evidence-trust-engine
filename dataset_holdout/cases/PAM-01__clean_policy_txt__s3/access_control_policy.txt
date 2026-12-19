@@ -1,0 +1,7 @@
+Access Control Policy
+Version: 2.1
+Owner: IT Security Manager
+Approval date: 14 January 2026
+Privileged accounts must be reviewed at least quarterly by the system owner and approved by the IT Security Manager.
+
+Standard user | Annually

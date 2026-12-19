@@ -1,0 +1,6 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.vik0,Domain Admin,AD,K. Ito,L. Okafor,2026-09-17,remove
+adm.tom1,Domain Admin,AD,K. Ito,L. Okafor,2026-09-17,retain
+adm.jo2,Global Admin,Entra ID,K. Ito,L. Okafor,2026-09-17,retain
+adm.vik3,Domain Admin,AD,K. Ito,L. Okafor,2026-09-17,retain
+adm.zane4,Domain Admin,AD,K. Ito,L. Okafor,2026-09-17,retain

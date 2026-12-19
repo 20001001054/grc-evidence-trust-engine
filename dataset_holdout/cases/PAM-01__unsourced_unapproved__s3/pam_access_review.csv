@@ -1,0 +1,6 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.sana0,Domain Admin,AD,K. Ito,,2026-09-20,retain
+adm.gus1,Domain Admin,AD,K. Ito,,2026-09-20,retain
+adm.amira2,Domain Admin,AD,K. Ito,,2026-09-20,retain
+adm.mo3,Global Admin,Entra ID,K. Ito,,2026-09-20,retain
+adm.kofi4,Global Admin,Entra ID,K. Ito,,2026-09-20,retain

@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD
+Reviewer: K. Ito
+Approver: S. Novak
+Review date: 2026-03-15
+Population: 4 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.kofi0, adm.nia1, adm.amira2, adm.ivan3

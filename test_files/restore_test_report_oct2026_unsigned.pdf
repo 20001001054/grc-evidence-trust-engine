@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4681 >>
+stream
+0.26 0.22 0.79 rg 0 782 595 60 re f
+1 1 1 rg BT /F2 20 Tf 56 812 Td (Restore Test Report) Tj ET
+0.88 0.88 1 rg BT /F1 9.5 Tf 56 794 Td (Northwind Ltd \(fictional\)  |  Infrastructure Team  |  Synthetic sample) Tj ET
+0.12 0.14 0.2 rg BT /F2 12.5 Tf 56 748 Td (Test summary) Tj ET
+0.82 0.84 0.89 RG 0.6 w 56 740 m 539 740 l S
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 720 Td (Report ID:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 720 Td (RT-2026-10-FS02) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 701 Td (Control:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 701 Td (BAK-01  Backups are taken and restores are tested) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 682 Td (System:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 682 Td (Finance file server \(FS-02\)) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 663 Td (Test date:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 663 Td (2026-10-20) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 644 Td (Backup restored:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 644 Td (Weekly full backup of 2026-10-15 \(Veeam job FS02-WEEKLY\)) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 625 Td (Result:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 625 Td (Successful - all sampled data restored and verified) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 606 Td (Tested by:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 606 Td (J. Okoro, Systems Engineer) Tj ET
+0.38 0.41 0.49 rg BT /F2 10.5 Tf 56 587 Td (Approver:) Tj ET
+0.12 0.14 0.2 rg BT /F1 10.5 Tf 176 587 Td () Tj ET
+0.12 0.14 0.2 rg BT /F2 12.5 Tf 56 554 Td (Restore steps performed) Tj ET
+0.82 0.84 0.89 RG 0.6 w 56 546 m 539 546 l S
+0.95 0.95 0.98 rg 56 522 483 20 re f
+0.38 0.41 0.49 rg BT /F2 9.5 Tf 64 528 Td (#) Tj ET
+0.38 0.41 0.49 rg BT /F2 9.5 Tf 96 528 Td (Step) Tj ET
+0.38 0.41 0.49 rg BT /F2 9.5 Tf 356 528 Td (Time taken) Tj ET
+0.38 0.41 0.49 rg BT /F2 9.5 Tf 456 528 Td (Outcome) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 64 509 Td (1) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 96 509 Td (Select restore point \(2026-10-15 full\)) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 356 509 Td (2 min) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 456 509 Td (Done) Tj ET
+0.82 0.84 0.89 RG 0.4 w 56 503 m 539 503 l S
+0.12 0.14 0.2 rg BT /F1 10 Tf 64 491 Td (2) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 96 491 Td (Restore 3 sample folders to isolated host) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 356 491 Td (26 min) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 456 491 Td (Done) Tj ET
+0.82 0.84 0.89 RG 0.4 w 56 485 m 539 485 l S
+0.12 0.14 0.2 rg BT /F1 10 Tf 64 473 Td (3) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 96 473 Td (Compare file hashes with production copy) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 356 473 Td (9 min) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 456 473 Td (Match) Tj ET
+0.82 0.84 0.89 RG 0.4 w 56 467 m 539 467 l S
+0.12 0.14 0.2 rg BT /F1 10 Tf 64 455 Td (4) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 96 455 Td (Open sample files with finance team) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 356 455 Td (10 min) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 456 455 Td (Readable) Tj ET
+0.82 0.84 0.89 RG 0.4 w 56 449 m 539 449 l S
+0.12 0.14 0.2 rg BT /F1 10 Tf 64 437 Td (5) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 96 437 Td (Remove restored data from isolated host) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 356 437 Td (3 min) Tj ET
+0.12 0.14 0.2 rg BT /F1 10 Tf 456 437 Td (Done) Tj ET
+0.82 0.84 0.89 RG 0.4 w 56 431 m 539 431 l S
+0.12 0.14 0.2 rg BT /F2 12.5 Tf 56 402 Td (Recovery measures) Tj ET
+0.82 0.84 0.89 RG 0.6 w 56 394 m 539 394 l S
+0.38 0.41 0.49 rg BT /F1 10.5 Tf 56 374 Td (Recovery time objective \(RTO\)) Tj ET
+0.12 0.14 0.2 rg BT /F2 10.5 Tf 276 374 Td (4 hours) Tj ET
+0.38 0.41 0.49 rg BT /F1 10.5 Tf 56 356 Td (Actual restore time) Tj ET
+0.12 0.14 0.2 rg BT /F2 10.5 Tf 276 356 Td (50 minutes) Tj ET
+0.38 0.41 0.49 rg BT /F1 10.5 Tf 56 338 Td (Recovery point objective \(RPO\)) Tj ET
+0.12 0.14 0.2 rg BT /F2 10.5 Tf 276 338 Td (24 hours) Tj ET
+0.38 0.41 0.49 rg BT /F1 10.5 Tf 56 320 Td (Data age at restore) Tj ET
+0.12 0.14 0.2 rg BT /F2 10.5 Tf 276 320 Td (5 days \(weekly full\)) Tj ET
+0.38 0.41 0.49 rg BT /F1 9.5 Tf 56 296 Td (Note: the restore used a weekly full backup, so data was 5 days old. This is within policy) Tj ET
+0.38 0.41 0.49 rg BT /F1 9.5 Tf 56 283 Td (for this file server, which holds archived finance records.) Tj ET
+0.12 0.14 0.2 rg BT /F2 12.5 Tf 56 249 Td (Sign-off) Tj ET
+0.82 0.84 0.89 RG 0.6 w 56 241 m 539 241 l S
+0.71 0.14 0.09 rg BT /F2 10.5 Tf 56 219 Td (Awaiting approval. Not yet signed off.) Tj ET
+0.38 0.41 0.49 RG 0.8 w 56 179 m 256 179 l S
+0.38 0.41 0.49 rg BT /F1 9 Tf 56 166 Td (Signature) Tj ET
+0.38 0.41 0.49 rg BT /F1 8.5 Tf 56 40 Td (Synthetic test document for the GRC Evidence Trust Engine. Not a real company record.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Title (Restore Test Report RT-2026-10-FS02) /Author (Infrastructure Team - synthetic sample) /Creator (GRC Evidence Trust Engine test generator) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004984 00000 n 
+0000005081 00000 n 
+0000005183 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+5350
+%%EOF

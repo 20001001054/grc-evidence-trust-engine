@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD
+Reviewer: A. Reyes
+Approver: D. Mensah
+Review date: 2026-10-15
+Population: 7 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.sana0, adm.rui1, adm.nia2, adm.nia3, adm.uma4, adm.ivan5, adm.lena6

@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.rui0,Domain Admin,AD,L. Okafor,D. Mensah,2026-09-29,retain
+adm.quinn1,Domain Admin,AD,L. Okafor,D. Mensah,2026-09-29,retain
+adm.sana2,Domain Admin,AD,L. Okafor,D. Mensah,2026-09-29,retain
+adm.amira3,Domain Admin,AD,L. Okafor,D. Mensah,2026-09-29,retain
+adm.ben4,Domain Admin,AD,L. Okafor,D. Mensah,2026-09-29,retain
+adm.mo5,Global Admin,Entra ID,L. Okafor,D. Mensah,2026-09-29,retain

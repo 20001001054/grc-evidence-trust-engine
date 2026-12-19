@@ -1,0 +1,7 @@
+Security Awareness Policy
+Version: 1.4
+Owner: HR Director
+Approval date: 2026-02-02
+
+All staff must complete annual security awareness training, including phishing recognition
+and reporting procedures. Completion is tracked in the learning management system.

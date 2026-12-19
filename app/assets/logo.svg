@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B50E8"/>
+      <stop offset="1" stop-color="#3426B0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,2) scale(0.94)">
+    <path d="M32 4 L54 12 V30 C54 44.5 44.6 55.4 32 60 C19.4 55.4 10 44.5 10 30 V12 Z" fill="url(#g)"/>
+    <path d="M32 9.5 L49 15.6 V30 C49 41.6 41.8 50.6 32 54.6" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+    <rect x="21" y="19" width="22" height="27" rx="3" fill="#FFFFFF"/>
+    <rect x="25" y="24" width="10" height="2.4" rx="1.2" fill="#C9C5F5"/>
+    <rect x="25" y="29" width="14" height="2.4" rx="1.2" fill="#C9C5F5"/>
+    <circle cx="40" cy="41" r="9" fill="#2E9E57" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M35.8 41.2 L38.9 44.2 L44.4 38.3" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="62" y="29" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1F2433">Evidence Trust</text>
+  <text x="62" y="49" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="2.6" fill="#4338CA">ENGINE</text>
+</svg>

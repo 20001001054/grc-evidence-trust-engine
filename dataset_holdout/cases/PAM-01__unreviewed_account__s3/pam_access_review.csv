@@ -1,0 +1,6 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.mo0,Domain Admin,AD,K. Ito,S. Novak,2026-10-16,retain
+adm.hana1,Domain Admin,AD,K. Ito,S. Novak,2026-10-16,retain
+adm.rui2,Global Admin,Entra ID,K. Ito,S. Novak,2026-10-16,retain
+adm.nia3,Domain Admin,AD,K. Ito,S. Novak,2026-10-16,retain
+adm.wen4,Domain Admin,AD,K. Ito,S. Novak,2026-10-16,retain

@@ -1,0 +1,8 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.gus0,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.eli1,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.lena2,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.ivan3,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.quinn4,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.amira5,Domain Admin,AD,K. Ito,R. Patel,2026-10-17,retain
+adm.rui6,Global Admin,Entra ID,K. Ito,R. Patel,2026-10-17,retain

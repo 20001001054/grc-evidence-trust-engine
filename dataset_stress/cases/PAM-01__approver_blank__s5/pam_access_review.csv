@@ -1,0 +1,7 @@
+Username,role,system,Reviewed By,Authoriser,Review Date,Outcome
+adm.sana0,Domain Admin,AD,S. Novak,,2026-09-21,Retain
+adm.ivan1,Domain Admin,AD,S. Novak,,2026-09-21,Retain
+adm.hana2,Domain Admin,AD,S. Novak,,2026-09-21,Retain
+adm.uma3,Domain Admin,AD,S. Novak,,2026-09-21,Retain
+adm.vik4,Global Admin,Entra ID,S. Novak,,2026-09-21,Retain
+adm.wen5,Domain Admin,AD,S. Novak,,2026-09-21,Retain

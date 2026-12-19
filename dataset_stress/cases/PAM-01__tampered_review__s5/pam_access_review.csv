@@ -1,0 +1,5 @@
+Account Name,role,system,Reviewed By,Authoriser,Reviewed On,Outcome
+adm.lena0,Domain Admin,AD,R. Patel,S. Novak,2026-09-21,Retain
+adm.hana1,Domain Admin,AD,R. Patel,S. Novak,2026-09-21,Retain
+adm.ivan2,Global Admin,Entra ID,R. Patel,S. Novak,2026-09-21,Retain
+adm.sana3,Domain Admin,AD,R. Patel,S. Novak,2026-09-21,Retain

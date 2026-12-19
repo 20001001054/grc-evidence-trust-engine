@@ -1,0 +1,6 @@
+Quarterly Vulnerability Scan Summary
+Scan date: 2026-10-28
+Period: 2026-10-01 to 2026-10-28
+Scope: All production servers
+Assets scanned: 57 of 57
+Critical findings: 3 (tracked in remediation tracker)

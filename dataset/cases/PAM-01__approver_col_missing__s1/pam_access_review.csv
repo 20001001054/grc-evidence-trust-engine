@@ -1,0 +1,8 @@
+account,role,system,reviewer,review_date,decision
+adm.vik0,Global Admin,Entra ID,D. Mensah,2026-09-27,retain
+adm.jo1,Domain Admin,AD,D. Mensah,2026-09-27,retain
+adm.chen2,Global Admin,Entra ID,D. Mensah,2026-09-27,retain
+adm.farah3,Global Admin,Entra ID,D. Mensah,2026-09-27,retain
+adm.quinn4,Global Admin,Entra ID,D. Mensah,2026-09-27,retain
+adm.quinn5,Global Admin,Entra ID,D. Mensah,2026-09-27,retain
+adm.tom6,Domain Admin,AD,D. Mensah,2026-09-27,retain

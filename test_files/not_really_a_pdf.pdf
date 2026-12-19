@@ -1,0 +1,2 @@
+This is a plain text file renamed to .pdf.
+The engine should refuse it because it does not start with a real PDF signature.

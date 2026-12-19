@@ -1,0 +1,1725 @@
+{
+  "dataset_version": "1.1.0-stress",
+  "cases": 136,
+  "rule_version": "rules-1.1.0",
+  "model_version": "tfidf-relevance-1.1.0",
+  "systems": {
+    "baseline": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.31,
+          "recall": 1.0,
+          "f1": 0.473,
+          "support": 22,
+          "predicted": 71
+        },
+        "INCOMPLETE": {
+          "precision": 0.714,
+          "recall": 0.139,
+          "f1": 0.233,
+          "support": 36,
+          "predicted": 7
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.19,
+          "recall": 1.0,
+          "f1": 0.32,
+          "support": 8,
+          "predicted": 42
+        },
+        "PROVENANCE_GAP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "MANUAL_REVIEW": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12,
+          "predicted": 0
+        }
+      },
+      "micro": {
+        "precision": 0.292,
+        "recall": 0.307,
+        "f1": 0.299
+      },
+      "macro_f1": 0.147,
+      "clean_cases": 42,
+      "clean_cases_flagged": 28,
+      "false_positive_rate_clean": 0.667,
+      "exact_match_rate": 0.184,
+      "exact_match_by_family": {
+        "ambiguity": "0/10",
+        "clean": "4/8",
+        "completeness": "0/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "3/12",
+        "freshness": "8/12",
+        "integrity": "0/8",
+        "multi_issue": "0/10",
+        "provenance": "0/10",
+        "relevance": "3/8",
+        "robustness": "7/22"
+      }
+    },
+    "rules_only": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 0.303,
+          "recall": 0.833,
+          "f1": 0.444,
+          "support": 36,
+          "predicted": 99
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.555,
+        "recall": 0.754,
+        "f1": 0.639
+      },
+      "macro_f1": 0.635,
+      "clean_cases": 42,
+      "clean_cases_flagged": 30,
+      "false_positive_rate_clean": 0.714,
+      "exact_match_rate": 0.375,
+      "exact_match_by_family": {
+        "ambiguity": "4/10",
+        "clean": "2/8",
+        "completeness": "21/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "2/12",
+        "freshness": "2/12",
+        "integrity": "6/8",
+        "multi_issue": "3/10",
+        "provenance": "3/10",
+        "relevance": "0/8",
+        "robustness": "8/22"
+      },
+      "findings_total": 286,
+      "source_grounding_rate": 1.0
+    },
+    "rules+consistency": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 0.343,
+          "recall": 1.0,
+          "f1": 0.511,
+          "support": 36,
+          "predicted": 105
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 0.857,
+          "f1": 0.923,
+          "support": 14,
+          "predicted": 12
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.601,
+        "recall": 0.912,
+        "f1": 0.725
+      },
+      "macro_f1": 0.776,
+      "clean_cases": 42,
+      "clean_cases_flagged": 30,
+      "false_positive_rate_clean": 0.714,
+      "exact_match_rate": 0.449,
+      "exact_match_by_family": {
+        "ambiguity": "4/10",
+        "clean": "2/8",
+        "completeness": "24/24",
+        "consistency": "4/12",
+        "false_positive_challenge": "2/12",
+        "freshness": "2/12",
+        "integrity": "6/8",
+        "multi_issue": "6/10",
+        "provenance": "3/10",
+        "relevance": "0/8",
+        "robustness": "8/22"
+      },
+      "findings_total": 316,
+      "source_grounding_rate": 1.0
+    },
+    "full": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 0.343,
+          "recall": 1.0,
+          "f1": 0.511,
+          "support": 36,
+          "predicted": 105
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 0.857,
+          "f1": 0.923,
+          "support": 14,
+          "predicted": 12
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.242,
+          "recall": 1.0,
+          "f1": 0.39,
+          "support": 8,
+          "predicted": 33
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.544,
+        "recall": 0.982,
+        "f1": 0.7
+      },
+      "macro_f1": 0.832,
+      "clean_cases": 42,
+      "clean_cases_flagged": 30,
+      "false_positive_rate_clean": 0.714,
+      "exact_match_rate": 0.456,
+      "exact_match_by_family": {
+        "ambiguity": "4/10",
+        "clean": "2/8",
+        "completeness": "19/24",
+        "consistency": "4/12",
+        "false_positive_challenge": "2/12",
+        "freshness": "2/12",
+        "integrity": "6/8",
+        "multi_issue": "6/10",
+        "provenance": "3/10",
+        "relevance": "6/8",
+        "robustness": "8/22"
+      },
+      "findings_total": 352,
+      "source_grounding_rate": 1.0
+    }
+  },
+  "full_system_errors": [
+    {
+      "case_id": "PAM-01__clean__s5",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean__s6",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_txt_review__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.txt' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_txt_review__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.txt' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_textual_dates__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_textual_dates__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_us_dates__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_us_dates__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_numeric_dates__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_numeric_dates__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_policy_txt__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__clean_policy_txt__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_review__s5",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_review__s6",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_review_txt__s5",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.txt' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_review_txt__s6",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.txt' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__unreviewed_account__s5",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__unreviewed_account__s6",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__removal_not_actioned__s5",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [
+        "CONTRADICTION"
+      ],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__removal_not_actioned__s6",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [
+        "CONTRADICTION"
+      ],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__policy_annual__s5",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__policy_annual__s6",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__wrong_policy__s5",
+      "family": "relevance",
+      "expected": [
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__wrong_policy__s6",
+      "family": "relevance",
+      "expected": [
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__no_source_review__s5",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__no_source_review__s6",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__export_undated__s5",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__export_undated__s6",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__tampered_review__s6",
+      "family": "integrity",
+      "expected": [
+        "INTEGRITY_MISMATCH"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "INTEGRITY_MISMATCH"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__ambiguous_review_date__s5",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__ambiguous_review_date__s6",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__scanned_review__s5",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'privileged_accounts_export.csv' (account_export) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__disabled_account_in_export__s5",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__disabled_account_in_export__s6",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__split_reviews__s5",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_review_ad.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_review_ad.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_review_ad.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'pam_review_entra.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_review_entra.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__split_reviews__s6",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_review_ad.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_review_ad.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_review_ad.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'pam_review_entra.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_review_entra.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__old_and_new_review__s5",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__old_and_new_review__s6",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review_q1.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_and_unreviewed__s5",
+      "family": "multi_issue",
+      "expected": [
+        "CONTRADICTION",
+        "STALE"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'decision': no 'decision' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "PAM-01__stale_and_unreviewed__s6",
+      "family": "multi_issue",
+      "expected": [
+        "CONTRADICTION",
+        "STALE"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'pam_access_review.csv' (access_review) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'pam_access_review.csv' (access_review) is missing required field 'population': no 'population' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean__s5",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords. Its text is most similar to VUL-01 (similarity 0.06 vs 0.05 for BAK-01)."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean__s6",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'restore_test_record.txt' (restore_test) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean_docx__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords. Its text is most similar to VUL-01 (similarity 0.06 vs 0.05 for BAK-01)."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean_docx__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__daily_backups_text__s5",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__daily_backups_text__s6",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_restore_test__s5",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_restore_test__s6",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords. Its text is most similar to VUL-01 (similarity 0.06 vs 0.05 for BAK-01)."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_jobs__s5",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_jobs__s6",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_unapproved__s5",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords. Its text is most similar to VUL-01 (similarity 0.06 vs 0.05 for BAK-01)."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_unapproved__s6",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__blank_job_status__s5",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_missing__s5",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_missing__s6",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords. Its text is most similar to VUL-01 (similarity 0.06 vs 0.05 for BAK-01)."
+      ]
+    },
+    {
+      "case_id": "BAK-01__annual_restore__s5",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__annual_restore__s6",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'restore_test_record.txt' (restore_test) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__no_source__s5",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'restore_test_record.txt' (restore_test) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "BAK-01__tampered_jobs__s5",
+      "family": "integrity",
+      "expected": [
+        "INTEGRITY_MISMATCH"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "INTEGRITY_MISMATCH"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'restore_test_record.txt' (restore_test) is missing required field 'approver': no 'approver' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_test_date__s5",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_unsourced__s5",
+      "family": "multi_issue",
+      "expected": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_unsourced__s6",
+      "family": "multi_issue",
+      "expected": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'job_date': no 'job_date' field, column or labelled line was found.",
+        "'backup_job_report.csv' (backup_job_report) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'restore_test_record.txt' (restore_test) is missing required field 'approver': no 'approver' field, column or labelled line was found.",
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__clean__s5",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "9 active record(s) in 'hr_headcount.csv' do not appear in any linked training completion: amira.ito, ben.jones, chen.silva, dara.fischer, dara.lopez ...."
+      ]
+    },
+    {
+      "case_id": "TRN-01__clean__s6",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found."
+      ]
+    },
+    {
+      "case_id": "TRN-01__clean_textual_dates__s5",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "11 active record(s) in 'hr_headcount.csv' do not appear in any linked training completion: amira.brown, amira.hall, amira.patel, ben.hall, ben.patel ...."
+      ]
+    },
+    {
+      "case_id": "TRN-01__clean_textual_dates__s6",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__leavers_in_lms__s5",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "13 active record(s) in 'hr_headcount.csv' do not appear in any linked training completion: ben.reyes, dara.novak, dara.tanaka, gus.jones, gus.patel ...."
+      ]
+    },
+    {
+      "case_id": "TRN-01__leavers_in_lms__s6",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__stale_completions__s5",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "10 active record(s) in 'hr_headcount.csv' do not appear in any linked training completion: amira.costa, chen.mensah, chen.okafor, eli.evans, eli.novak ...."
+      ]
+    },
+    {
+      "case_id": "TRN-01__stale_completions__s6",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE"
+      ],
+      "false_positives": [
+        "INCOMPLETE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "12 active record(s) in 'hr_headcount.csv' do not appear in any linked training completion: amira.costa, amira.okafor, chen.ahmed, dara.jones, dara.reyes ...."
+      ]
+    },
+    {
+      "case_id": "TRN-01__no_source__s5",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__no_source__s6",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__ambiguous_dates__s5",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'training_completion.csv' (training_completion) is missing required field 'status': no 'status' field, column or labelled line was found.",
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "TRN-01__ambiguous_dates__s6",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "MANUAL_REVIEW",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'training_completion.csv' (training_completion) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' (hr_headcount) is missing required field 'employee': no 'employee' field, column or labelled line was found.",
+        "'hr_headcount.csv' may not support TRN-01 ('Staff complete annual security awareness training'): it contains none of the control's keywords."
+      ]
+    }
+  ],
+  "error_counts": {
+    "FP:INCOMPLETE": 69,
+    "FN:CONTRADICTION": 2,
+    "FP:WEAK_RELEVANCE": 25
+  }
+}

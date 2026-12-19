@@ -1,0 +1,7 @@
+Account Name,role,system,Reviewed By,Approved By,Review Date,Outcome
+adm.lena0,Domain Admin,AD,A. Reyes,R. Patel,2026-09-24,Retain
+adm.farah1,Domain Admin,AD,A. Reyes,R. Patel,2026-09-24,Retain
+adm.vik2,Global Admin,Entra ID,A. Reyes,R. Patel,2026-09-24,Retain
+adm.uma3,Global Admin,Entra ID,A. Reyes,R. Patel,2026-09-24,Retain
+adm.eli4,Domain Admin,AD,A. Reyes,R. Patel,2026-09-24,Retain
+adm.rui5,Domain Admin,AD,A. Reyes,R. Patel,2026-09-24,Retain

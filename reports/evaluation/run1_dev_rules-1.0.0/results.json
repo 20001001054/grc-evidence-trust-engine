@@ -1,0 +1,822 @@
+{
+  "dataset_version": "1.0.0",
+  "cases": 136,
+  "rule_version": "rules-1.0.0",
+  "model_version": "tfidf-relevance-1.0.0",
+  "systems": {
+    "baseline": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.247,
+          "recall": 1.0,
+          "f1": 0.396,
+          "support": 18,
+          "predicted": 73
+        },
+        "INCOMPLETE": {
+          "precision": 0.571,
+          "recall": 0.111,
+          "f1": 0.186,
+          "support": 36,
+          "predicted": 7
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.222,
+          "recall": 1.0,
+          "f1": 0.364,
+          "support": 8,
+          "predicted": 36
+        },
+        "PROVENANCE_GAP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "MANUAL_REVIEW": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12,
+          "predicted": 0
+        }
+      },
+      "micro": {
+        "precision": 0.259,
+        "recall": 0.273,
+        "f1": 0.265
+      },
+      "macro_f1": 0.135,
+      "clean_cases": 42,
+      "clean_cases_flagged": 26,
+      "false_positive_rate_clean": 0.619,
+      "exact_match_rate": 0.176,
+      "exact_match_by_family": {
+        "ambiguity": "0/10",
+        "clean": "4/8",
+        "completeness": "0/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "4/12",
+        "freshness": "8/12",
+        "integrity": "0/8",
+        "multi_issue": "0/10",
+        "provenance": "0/10",
+        "relevance": "0/8",
+        "robustness": "8/22"
+      }
+    },
+    "rules_only": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.818,
+          "recall": 1.0,
+          "f1": 0.9,
+          "support": 18,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 0.778,
+          "f1": 0.875,
+          "support": 36,
+          "predicted": 28
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.952,
+        "recall": 0.727,
+        "f1": 0.825
+      },
+      "macro_f1": 0.682,
+      "clean_cases": 42,
+      "clean_cases_flagged": 0,
+      "false_positive_rate_clean": 0.0,
+      "exact_match_rate": 0.779,
+      "exact_match_by_family": {
+        "ambiguity": "10/10",
+        "clean": "8/8",
+        "completeness": "20/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "12/12",
+        "freshness": "12/12",
+        "integrity": "8/8",
+        "multi_issue": "4/10",
+        "provenance": "10/10",
+        "relevance": "0/8",
+        "robustness": "22/22"
+      },
+      "findings_total": 98,
+      "source_grounding_rate": 1.0
+    },
+    "rules+consistency": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.818,
+          "recall": 1.0,
+          "f1": 0.9,
+          "support": 18,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 36,
+          "predicted": 36
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.962,
+        "recall": 0.927,
+        "f1": 0.944
+      },
+      "macro_f1": 0.843,
+      "clean_cases": 42,
+      "clean_cases_flagged": 0,
+      "false_positive_rate_clean": 0.0,
+      "exact_match_rate": 0.941,
+      "exact_match_by_family": {
+        "ambiguity": "10/10",
+        "clean": "8/8",
+        "completeness": "24/24",
+        "consistency": "12/12",
+        "false_positive_challenge": "12/12",
+        "freshness": "12/12",
+        "integrity": "8/8",
+        "multi_issue": "10/10",
+        "provenance": "10/10",
+        "relevance": "0/8",
+        "robustness": "22/22"
+      },
+      "findings_total": 124,
+      "source_grounding_rate": 1.0
+    },
+    "full": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.818,
+          "recall": 1.0,
+          "f1": 0.9,
+          "support": 18,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 36,
+          "predicted": 36
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "support": 8,
+          "predicted": 32
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 0.797,
+        "recall": 1.0,
+        "f1": 0.887
+      },
+      "macro_f1": 0.9,
+      "clean_cases": 42,
+      "clean_cases_flagged": 6,
+      "false_positive_rate_clean": 0.143,
+      "exact_match_rate": 0.794,
+      "exact_match_by_family": {
+        "ambiguity": "8/10",
+        "clean": "6/8",
+        "completeness": "18/24",
+        "consistency": "10/12",
+        "false_positive_challenge": "10/12",
+        "freshness": "8/12",
+        "integrity": "8/8",
+        "multi_issue": "8/10",
+        "provenance": "8/10",
+        "relevance": "4/8",
+        "robustness": "20/22"
+      },
+      "findings_total": 158,
+      "source_grounding_rate": 1.0
+    }
+  },
+  "full_system_errors": [
+    {
+      "case_id": "VUL-01__wrong_document__s1",
+      "family": "relevance",
+      "expected": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "STALE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "Newest scan_report evidence ('awareness_training_summary.txt') speaks for 2026-02-02 (labelled 'approval date' at lines 1-4). That is 272 days before 2026-11-01; the allowed window is 31 days."
+      ]
+    },
+    {
+      "case_id": "VUL-01__wrong_document__s2",
+      "family": "relevance",
+      "expected": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "STALE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "Newest scan_report evidence ('awareness_training_summary.txt') speaks for 2026-02-02 (labelled 'approval date' at lines 1-4). That is 272 days before 2026-11-01; the allowed window is 31 days."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean__s1",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean__s2",
+      "family": "clean",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean_docx__s1",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__clean_docx__s2",
+      "family": "robustness",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__daily_backups_text__s1",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__daily_backups_text__s2",
+      "family": "false_positive_challenge",
+      "expected": [],
+      "predicted": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_restore_test__s1",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_restore_test__s2",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_jobs__s1",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__stale_jobs__s2",
+      "family": "freshness",
+      "expected": [
+        "STALE"
+      ],
+      "predicted": [
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_unapproved__s1",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_unapproved__s2",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__blank_job_status__s1",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__blank_job_status__s2",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_missing__s1",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__restore_missing__s2",
+      "family": "completeness",
+      "expected": [
+        "INCOMPLETE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__annual_restore__s1",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__annual_restore__s2",
+      "family": "consistency",
+      "expected": [
+        "CONTRADICTION"
+      ],
+      "predicted": [
+        "CONTRADICTION",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__wrong_document__s1",
+      "family": "relevance",
+      "expected": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "STALE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "Newest restore_test evidence ('awareness_policy.txt') speaks for 2026-02-02 (labelled 'approval date' at lines 1-4). That is 272 days before 2026-11-01; the allowed window is 183 days."
+      ]
+    },
+    {
+      "case_id": "BAK-01__wrong_document__s2",
+      "family": "relevance",
+      "expected": [
+        "INCOMPLETE",
+        "WEAK_RELEVANCE"
+      ],
+      "predicted": [
+        "INCOMPLETE",
+        "STALE",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "STALE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "Newest restore_test evidence ('awareness_policy.txt') speaks for 2026-02-02 (labelled 'approval date' at lines 1-4). That is 272 days before 2026-11-01; the allowed window is 183 days."
+      ]
+    },
+    {
+      "case_id": "BAK-01__no_source__s1",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__no_source__s2",
+      "family": "provenance",
+      "expected": [
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_test_date__s1",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "MANUAL_REVIEW",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_test_date__s2",
+      "family": "ambiguity",
+      "expected": [
+        "MANUAL_REVIEW"
+      ],
+      "predicted": [
+        "MANUAL_REVIEW",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_unsourced__s1",
+      "family": "multi_issue",
+      "expected": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    },
+    {
+      "case_id": "BAK-01__ambiguous_unsourced__s2",
+      "family": "multi_issue",
+      "expected": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP"
+      ],
+      "predicted": [
+        "MANUAL_REVIEW",
+        "PROVENANCE_GAP",
+        "WEAK_RELEVANCE"
+      ],
+      "false_positives": [
+        "WEAK_RELEVANCE"
+      ],
+      "false_negatives": [],
+      "explanations": [
+        "'backup_job_report.csv' may not support BAK-01 ('Backups are taken and restores are tested'): it contains none of the control's keywords."
+      ]
+    }
+  ],
+  "error_counts": {
+    "FP:STALE": 4,
+    "FP:WEAK_RELEVANCE": 24
+  }
+}

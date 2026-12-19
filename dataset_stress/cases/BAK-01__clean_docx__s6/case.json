@@ -1,0 +1,19 @@
+{
+  "case_id": "BAK-01__clean_docx__s6",
+  "control_id": "BAK-01",
+  "as_of": "2026-11-01",
+  "evidence": [
+    {
+      "file": "backup_job_report.csv",
+      "evidence_type": "backup_job_report",
+      "source": "Backup console export",
+      "tamper": false
+    },
+    {
+      "file": "restore_test_record.docx",
+      "evidence_type": "restore_test",
+      "source": "DR test log",
+      "tamper": false
+    }
+  ]
+}

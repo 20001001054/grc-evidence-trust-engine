@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewer: K. Ito
+Approver: L. Okafor
+Review date: 2026-09-25
+Population: 5 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.omar0, adm.eli1, adm.eli2, adm.quinn3, adm.quinn4

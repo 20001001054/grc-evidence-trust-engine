@@ -1,0 +1,6 @@
+Restore Test Record
+System: SQL-01
+Date of test: 2026-08-21
+Result: Successful restore of 6 sampled folders
+Approved by: K. Ito
+Restore tests are performed every six months.

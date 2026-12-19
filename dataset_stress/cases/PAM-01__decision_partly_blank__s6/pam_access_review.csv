@@ -1,0 +1,6 @@
+Account Name,role,system,Reviewed By,Approved By,Reviewed On,Reviewer Decision
+adm.lena0,Global Admin,Entra ID,D. Mensah,A. Reyes,2026-09-27,Retain
+adm.zane1,Domain Admin,AD,D. Mensah,A. Reyes,2026-09-27,
+adm.gus2,Domain Admin,AD,D. Mensah,A. Reyes,2026-09-27,Retain
+adm.wen3,Domain Admin,AD,D. Mensah,A. Reyes,2026-09-27,
+adm.ivan4,Domain Admin,AD,D. Mensah,A. Reyes,2026-09-27,Retain

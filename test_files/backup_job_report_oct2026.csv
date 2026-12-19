@@ -1,0 +1,16 @@
+system,job_date,status,size_gb,duration_min
+FS-01,2026-10-01,success,412,38
+FS-02,2026-10-01,success,288,27
+DB-01,2026-10-01,success,96,12
+FS-01,2026-10-08,success,415,39
+FS-02,2026-10-08,success,290,28
+DB-01,2026-10-08,success,97,12
+FS-01,2026-10-15,success,418,40
+FS-02,2026-10-15,success,291,27
+DB-01,2026-10-15,success,98,13
+FS-01,2026-10-22,success,420,41
+FS-02,2026-10-22,success,293,28
+DB-01,2026-10-22,success,98,12
+FS-01,2026-10-29,success,423,41
+FS-02,2026-10-29,success,295,29
+DB-01,2026-10-29,success,99,13

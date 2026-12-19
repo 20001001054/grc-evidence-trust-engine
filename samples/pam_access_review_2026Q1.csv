@@ -1,0 +1,5 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.jsmith,Domain Admin,AD,R. Patel,L. Okafor,2026-03-28,retain
+adm.kwong,Domain Admin,AD,R. Patel,L. Okafor,2026-03-28,retain
+svc.backup,Backup Operator,AD,R. Patel,L. Okafor,2026-03-28,retain
+adm.tlee,Global Admin,Entra ID,R. Patel,L. Okafor,2026-03-28,remove

@@ -1,0 +1,8 @@
+Account Name,role,system,Status,last_login
+adm.nia0,Domain Admin,AD,Active,2026-10-19
+adm.omar1,Domain Admin,AD,Active,2026-10-28
+adm.ben2,Global Admin,Entra ID,Active,2026-10-31
+adm.jo3,Domain Admin,AD,Active,2026-10-25
+adm.wen4,Domain Admin,AD,Active,2026-10-18
+adm.ben5,Global Admin,Entra ID,Active,2026-10-24
+adm.omar6,Global Admin,Entra ID,Active,2026-10-21

@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewer: L. Okafor
+Approver: R. Patel
+Review date: 2026-04-19
+Population: 6 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.hana0, adm.tom1, adm.dara2, adm.ben3, adm.hana4, adm.mo5

@@ -1,0 +1,6 @@
+Restore Test Record
+System: FS-01
+Date of test: 2026-08-27
+Result: Successful restore of 5 sampled folders
+Authorised by: A. Reyes
+Restore tests are performed every six months.

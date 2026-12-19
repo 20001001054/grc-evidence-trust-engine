@@ -1,0 +1,6 @@
+Restore Test Record
+System: ERP-01
+Test date: 2026-08-23
+Result: Successful restore of 3 sampled folders
+Approver: R. Patel
+Restore tests are performed every six months.

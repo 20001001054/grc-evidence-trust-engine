@@ -1,0 +1,6 @@
+Restore Test Record
+System: SQL-01
+Test date: 2026-08-22
+Result: Successful restore of 4 sampled folders
+Approver: A. Reyes
+Restore tests are performed annually.

@@ -1,0 +1,9 @@
+account,role,system,status,last_login
+adm.lena0,Global Admin,Entra ID,active,2026-10-22
+adm.hana1,Global Admin,Entra ID,active,2026-10-31
+adm.omar2,Global Admin,Entra ID,active,2026-10-30
+adm.ben3,Global Admin,Entra ID,active,2026-10-25
+adm.dara4,Domain Admin,AD,active,2026-10-24
+adm.dara5,Global Admin,Entra ID,active,2026-10-24
+adm.lopez0d,Domain Admin,AD,disabled,2026-01-15
+adm.costa1d,Domain Admin,AD,disabled,2026-01-15

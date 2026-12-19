@@ -1,0 +1,5 @@
+Account Name,role,system,Status
+adm.eli0,Domain Admin,AD,Active
+adm.vik1,Global Admin,Entra ID,Active
+adm.kofi2,Global Admin,Entra ID,Active
+adm.ivan3,Domain Admin,AD,Active

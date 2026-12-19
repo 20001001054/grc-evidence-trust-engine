@@ -1,0 +1,6 @@
+Restore Test Record
+System: ERP-01
+Date of test: 2026-09-28
+Result: Successful restore of 2 sampled folders
+Authorised by: R. Patel
+Restore tests are performed annually.

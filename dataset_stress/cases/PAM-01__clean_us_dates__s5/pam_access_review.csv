@@ -1,0 +1,8 @@
+Username,role,system,Reviewed By,Approved By,Reviewed On,Outcome
+adm.lena0,Global Admin,Entra ID,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.lena1,Domain Admin,AD,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.yara2,Global Admin,Entra ID,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.pia3,Domain Admin,AD,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.nia4,Domain Admin,AD,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.chen5,Domain Admin,AD,R. Patel,S. Novak,"September 22, 2026",Retain
+adm.gus6,Global Admin,Entra ID,R. Patel,S. Novak,"September 22, 2026",Retain

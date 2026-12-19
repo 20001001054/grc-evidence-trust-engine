@@ -1,0 +1,137 @@
+case_id,control_id,family,variant,expected_issues,rationale,labeller,dataset_version
+PAM-01__clean__s3,PAM-01,clean,clean,,"Current review, matching export, quarterly policy",scenario-design,1.1.0
+PAM-01__clean__s4,PAM-01,clean,clean,,"Current review, matching export, quarterly policy",scenario-design,1.1.0
+PAM-01__clean_txt_review__s3,PAM-01,robustness,clean_txt_review,,Review as plain text,scenario-design,1.1.0
+PAM-01__clean_txt_review__s4,PAM-01,robustness,clean_txt_review,,Review as plain text,scenario-design,1.1.0
+PAM-01__clean_docx_review__s3,PAM-01,robustness,clean_docx_review,,Review as Word document,scenario-design,1.1.0
+PAM-01__clean_docx_review__s4,PAM-01,robustness,clean_docx_review,,Review as Word document,scenario-design,1.1.0
+PAM-01__clean_textual_dates__s3,PAM-01,robustness,clean_textual_dates,,Dates like '26 Sep 2026',scenario-design,1.1.0
+PAM-01__clean_textual_dates__s4,PAM-01,robustness,clean_textual_dates,,Dates like '26 Sep 2026',scenario-design,1.1.0
+PAM-01__clean_us_dates__s3,PAM-01,robustness,clean_us_dates,,"Dates like 'September 26, 2026'",scenario-design,1.1.0
+PAM-01__clean_us_dates__s4,PAM-01,robustness,clean_us_dates,,"Dates like 'September 26, 2026'",scenario-design,1.1.0
+PAM-01__clean_numeric_dates__s3,PAM-01,robustness,clean_numeric_dates,,Unambiguous dd/mm/yyyy,scenario-design,1.1.0
+PAM-01__clean_numeric_dates__s4,PAM-01,robustness,clean_numeric_dates,,Unambiguous dd/mm/yyyy,scenario-design,1.1.0
+PAM-01__clean_policy_txt__s3,PAM-01,robustness,clean_policy_txt,,Policy as text with table row,scenario-design,1.1.0
+PAM-01__clean_policy_txt__s4,PAM-01,robustness,clean_policy_txt,,Policy as text with table row,scenario-design,1.1.0
+PAM-01__stale_review__s3,PAM-01,freshness,stale_review,STALE,Review two quarters old,scenario-design,1.1.0
+PAM-01__stale_review__s4,PAM-01,freshness,stale_review,STALE,Review two quarters old,scenario-design,1.1.0
+PAM-01__stale_review_txt__s3,PAM-01,freshness,stale_review_txt,STALE,Old review in text format,scenario-design,1.1.0
+PAM-01__stale_review_txt__s4,PAM-01,freshness,stale_review_txt,STALE,Old review in text format,scenario-design,1.1.0
+PAM-01__approver_blank__s3,PAM-01,completeness,approver_blank,INCOMPLETE,No approval recorded,scenario-design,1.1.0
+PAM-01__approver_blank__s4,PAM-01,completeness,approver_blank,INCOMPLETE,No approval recorded,scenario-design,1.1.0
+PAM-01__approver_col_missing__s3,PAM-01,completeness,approver_col_missing,INCOMPLETE,No approver column,scenario-design,1.1.0
+PAM-01__approver_col_missing__s4,PAM-01,completeness,approver_col_missing,INCOMPLETE,No approver column,scenario-design,1.1.0
+PAM-01__decision_partly_blank__s3,PAM-01,completeness,decision_partly_blank,INCOMPLETE,Some decisions blank,scenario-design,1.1.0
+PAM-01__decision_partly_blank__s4,PAM-01,completeness,decision_partly_blank,INCOMPLETE,Some decisions blank,scenario-design,1.1.0
+PAM-01__export_missing__s3,PAM-01,completeness,export_missing,INCOMPLETE,Mandatory export absent,scenario-design,1.1.0
+PAM-01__export_missing__s4,PAM-01,completeness,export_missing,INCOMPLETE,Mandatory export absent,scenario-design,1.1.0
+PAM-01__unreviewed_account__s3,PAM-01,consistency,unreviewed_account,CONTRADICTION,Active admin in export not in review,scenario-design,1.1.0
+PAM-01__unreviewed_account__s4,PAM-01,consistency,unreviewed_account,CONTRADICTION,Active admin in export not in review,scenario-design,1.1.0
+PAM-01__removal_not_actioned__s3,PAM-01,consistency,removal_not_actioned,CONTRADICTION,Account marked remove is still active,scenario-design,1.1.0
+PAM-01__removal_not_actioned__s4,PAM-01,consistency,removal_not_actioned,CONTRADICTION,Account marked remove is still active,scenario-design,1.1.0
+PAM-01__policy_annual__s3,PAM-01,consistency,policy_annual,CONTRADICTION,"Policy says annual, control requires quarterly",scenario-design,1.1.0
+PAM-01__policy_annual__s4,PAM-01,consistency,policy_annual,CONTRADICTION,"Policy says annual, control requires quarterly",scenario-design,1.1.0
+PAM-01__wrong_policy__s3,PAM-01,relevance,wrong_policy,WEAK_RELEVANCE,Awareness policy linked as PAM policy,scenario-design,1.1.0
+PAM-01__wrong_policy__s4,PAM-01,relevance,wrong_policy,WEAK_RELEVANCE,Awareness policy linked as PAM policy,scenario-design,1.1.0
+PAM-01__no_source_review__s3,PAM-01,provenance,no_source_review,PROVENANCE_GAP,Review source unknown,scenario-design,1.1.0
+PAM-01__no_source_review__s4,PAM-01,provenance,no_source_review,PROVENANCE_GAP,Review source unknown,scenario-design,1.1.0
+PAM-01__export_undated__s3,PAM-01,provenance,export_undated,PROVENANCE_GAP,Export has no date,scenario-design,1.1.0
+PAM-01__export_undated__s4,PAM-01,provenance,export_undated,PROVENANCE_GAP,Export has no date,scenario-design,1.1.0
+PAM-01__tampered_review__s3,PAM-01,integrity,tampered_review,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+PAM-01__tampered_review__s4,PAM-01,integrity,tampered_review,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+PAM-01__ambiguous_review_date__s3,PAM-01,ambiguity,ambiguous_review_date,MANUAL_REVIEW,Date like 03/09/2026,scenario-design,1.1.0
+PAM-01__ambiguous_review_date__s4,PAM-01,ambiguity,ambiguous_review_date,MANUAL_REVIEW,Date like 03/09/2026,scenario-design,1.1.0
+PAM-01__scanned_review__s3,PAM-01,ambiguity,scanned_review,MANUAL_REVIEW,Image-only PDF review,scenario-design,1.1.0
+PAM-01__scanned_review__s4,PAM-01,ambiguity,scanned_review,MANUAL_REVIEW,Image-only PDF review,scenario-design,1.1.0
+PAM-01__disabled_account_in_export__s3,PAM-01,false_positive_challenge,disabled_account_in_export,,Count differs only because of disabled accounts,scenario-design,1.1.0
+PAM-01__disabled_account_in_export__s4,PAM-01,false_positive_challenge,disabled_account_in_export,,Count differs only because of disabled accounts,scenario-design,1.1.0
+PAM-01__split_reviews__s3,PAM-01,false_positive_challenge,split_reviews,,Two reviews together cover the whole export,scenario-design,1.1.0
+PAM-01__split_reviews__s4,PAM-01,false_positive_challenge,split_reviews,,Two reviews together cover the whole export,scenario-design,1.1.0
+PAM-01__old_and_new_review__s3,PAM-01,false_positive_challenge,old_and_new_review,,Old Q1 review superseded by current review,scenario-design,1.1.0
+PAM-01__old_and_new_review__s4,PAM-01,false_positive_challenge,old_and_new_review,,Old Q1 review superseded by current review,scenario-design,1.1.0
+PAM-01__stale_and_unreviewed__s3,PAM-01,multi_issue,stale_and_unreviewed,CONTRADICTION;STALE,Old review and unreviewed accounts,scenario-design,1.1.0
+PAM-01__stale_and_unreviewed__s4,PAM-01,multi_issue,stale_and_unreviewed,CONTRADICTION;STALE,Old review and unreviewed accounts,scenario-design,1.1.0
+PAM-01__unsourced_unapproved__s3,PAM-01,multi_issue,unsourced_unapproved,INCOMPLETE;PROVENANCE_GAP,No source and no approver,scenario-design,1.1.0
+PAM-01__unsourced_unapproved__s4,PAM-01,multi_issue,unsourced_unapproved,INCOMPLETE;PROVENANCE_GAP,No source and no approver,scenario-design,1.1.0
+VUL-01__clean__s3,VUL-01,clean,clean,,"Current scan, full coverage, matching inventory",scenario-design,1.1.0
+VUL-01__clean__s4,VUL-01,clean,clean,,"Current scan, full coverage, matching inventory",scenario-design,1.1.0
+VUL-01__clean_pdf__s3,VUL-01,robustness,clean_pdf,,Scan summary as PDF,scenario-design,1.1.0
+VUL-01__clean_pdf__s4,VUL-01,robustness,clean_pdf,,Scan summary as PDF,scenario-design,1.1.0
+VUL-01__clean_docx__s3,VUL-01,robustness,clean_docx,,Scan summary as Word,scenario-design,1.1.0
+VUL-01__clean_docx__s4,VUL-01,robustness,clean_docx,,Scan summary as Word,scenario-design,1.1.0
+VUL-01__clean_slash_counts__s3,VUL-01,robustness,clean_slash_counts,,Coverage written as 40/40,scenario-design,1.1.0
+VUL-01__clean_slash_counts__s4,VUL-01,robustness,clean_slash_counts,,Coverage written as 40/40,scenario-design,1.1.0
+VUL-01__weekly_scans__s3,VUL-01,false_positive_challenge,weekly_scans,,More frequent than required,scenario-design,1.1.0
+VUL-01__weekly_scans__s4,VUL-01,false_positive_challenge,weekly_scans,,More frequent than required,scenario-design,1.1.0
+VUL-01__stale_scan__s3,VUL-01,freshness,stale_scan,STALE,July scan assessed in November,scenario-design,1.1.0
+VUL-01__stale_scan__s4,VUL-01,freshness,stale_scan,STALE,July scan assessed in November,scenario-design,1.1.0
+VUL-01__partial_coverage__s3,VUL-01,completeness,partial_coverage,INCOMPLETE,Not all assets scanned,scenario-design,1.1.0
+VUL-01__partial_coverage__s4,VUL-01,completeness,partial_coverage,INCOMPLETE,Not all assets scanned,scenario-design,1.1.0
+VUL-01__missing_assets_field__s3,VUL-01,completeness,missing_assets_field,INCOMPLETE,Coverage figure absent,scenario-design,1.1.0
+VUL-01__missing_assets_field__s4,VUL-01,completeness,missing_assets_field,INCOMPLETE,Coverage figure absent,scenario-design,1.1.0
+VUL-01__inventory_mismatch__s3,VUL-01,consistency,inventory_mismatch,CONTRADICTION,Inventory larger than stated population,scenario-design,1.1.0
+VUL-01__inventory_mismatch__s4,VUL-01,consistency,inventory_mismatch,CONTRADICTION,Inventory larger than stated population,scenario-design,1.1.0
+VUL-01__quarterly_scans__s3,VUL-01,consistency,quarterly_scans,CONTRADICTION,States quarterly scanning for a monthly control,scenario-design,1.1.0
+VUL-01__quarterly_scans__s4,VUL-01,consistency,quarterly_scans,CONTRADICTION,States quarterly scanning for a monthly control,scenario-design,1.1.0
+VUL-01__wrong_document__s3,VUL-01,relevance,wrong_document,INCOMPLETE;STALE;WEAK_RELEVANCE,Training summary linked as scan report (v1.1 erratum: substitute is also outside the 31-day window),scenario-design,1.1.0
+VUL-01__wrong_document__s4,VUL-01,relevance,wrong_document,INCOMPLETE;STALE;WEAK_RELEVANCE,Training summary linked as scan report (v1.1 erratum: substitute is also outside the 31-day window),scenario-design,1.1.0
+VUL-01__no_source__s3,VUL-01,provenance,no_source,PROVENANCE_GAP,Scan source unknown,scenario-design,1.1.0
+VUL-01__no_source__s4,VUL-01,provenance,no_source,PROVENANCE_GAP,Scan source unknown,scenario-design,1.1.0
+VUL-01__tampered_scan__s3,VUL-01,integrity,tampered_scan,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+VUL-01__tampered_scan__s4,VUL-01,integrity,tampered_scan,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+VUL-01__ambiguous_scan_date__s3,VUL-01,ambiguity,ambiguous_scan_date,MANUAL_REVIEW,Date like 10/09/2026,scenario-design,1.1.0
+VUL-01__ambiguous_scan_date__s4,VUL-01,ambiguity,ambiguous_scan_date,MANUAL_REVIEW,Date like 10/09/2026,scenario-design,1.1.0
+VUL-01__stale_partial__s3,VUL-01,multi_issue,stale_partial,INCOMPLETE;STALE,Old and partial scan,scenario-design,1.1.0
+VUL-01__stale_partial__s4,VUL-01,multi_issue,stale_partial,INCOMPLETE;STALE,Old and partial scan,scenario-design,1.1.0
+BAK-01__clean__s3,BAK-01,clean,clean,,Recent jobs and signed-off restore test,scenario-design,1.1.0
+BAK-01__clean__s4,BAK-01,clean,clean,,Recent jobs and signed-off restore test,scenario-design,1.1.0
+BAK-01__clean_docx__s3,BAK-01,robustness,clean_docx,,Restore record as Word,scenario-design,1.1.0
+BAK-01__clean_docx__s4,BAK-01,robustness,clean_docx,,Restore record as Word,scenario-design,1.1.0
+BAK-01__daily_backups_text__s3,BAK-01,false_positive_challenge,daily_backups_text,,'Backups run daily' must not be read as a restore frequency conflict,scenario-design,1.1.0
+BAK-01__daily_backups_text__s4,BAK-01,false_positive_challenge,daily_backups_text,,'Backups run daily' must not be read as a restore frequency conflict,scenario-design,1.1.0
+BAK-01__stale_restore_test__s3,BAK-01,freshness,stale_restore_test,STALE,Restore test 8 months old,scenario-design,1.1.0
+BAK-01__stale_restore_test__s4,BAK-01,freshness,stale_restore_test,STALE,Restore test 8 months old,scenario-design,1.1.0
+BAK-01__stale_jobs__s3,BAK-01,freshness,stale_jobs,STALE,Backup report from March,scenario-design,1.1.0
+BAK-01__stale_jobs__s4,BAK-01,freshness,stale_jobs,STALE,Backup report from March,scenario-design,1.1.0
+BAK-01__restore_unapproved__s3,BAK-01,completeness,restore_unapproved,INCOMPLETE,No approver,scenario-design,1.1.0
+BAK-01__restore_unapproved__s4,BAK-01,completeness,restore_unapproved,INCOMPLETE,No approver,scenario-design,1.1.0
+BAK-01__blank_job_status__s3,BAK-01,completeness,blank_job_status,INCOMPLETE,Some job statuses blank,scenario-design,1.1.0
+BAK-01__blank_job_status__s4,BAK-01,completeness,blank_job_status,INCOMPLETE,Some job statuses blank,scenario-design,1.1.0
+BAK-01__restore_missing__s3,BAK-01,completeness,restore_missing,INCOMPLETE,No restore test,scenario-design,1.1.0
+BAK-01__restore_missing__s4,BAK-01,completeness,restore_missing,INCOMPLETE,No restore test,scenario-design,1.1.0
+BAK-01__annual_restore__s3,BAK-01,consistency,annual_restore,CONTRADICTION,Annual restore tests for a six-monthly control,scenario-design,1.1.0
+BAK-01__annual_restore__s4,BAK-01,consistency,annual_restore,CONTRADICTION,Annual restore tests for a six-monthly control,scenario-design,1.1.0
+BAK-01__wrong_document__s3,BAK-01,relevance,wrong_document,INCOMPLETE;STALE;WEAK_RELEVANCE,Awareness policy linked as restore test (v1.1 erratum: substitute is also outside the 183-day window),scenario-design,1.1.0
+BAK-01__wrong_document__s4,BAK-01,relevance,wrong_document,INCOMPLETE;STALE;WEAK_RELEVANCE,Awareness policy linked as restore test (v1.1 erratum: substitute is also outside the 183-day window),scenario-design,1.1.0
+BAK-01__no_source__s3,BAK-01,provenance,no_source,PROVENANCE_GAP,Restore test source unknown,scenario-design,1.1.0
+BAK-01__no_source__s4,BAK-01,provenance,no_source,PROVENANCE_GAP,Restore test source unknown,scenario-design,1.1.0
+BAK-01__tampered_jobs__s3,BAK-01,integrity,tampered_jobs,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+BAK-01__tampered_jobs__s4,BAK-01,integrity,tampered_jobs,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+BAK-01__ambiguous_test_date__s3,BAK-01,ambiguity,ambiguous_test_date,MANUAL_REVIEW,Date like 03/04/2026,scenario-design,1.1.0
+BAK-01__ambiguous_test_date__s4,BAK-01,ambiguity,ambiguous_test_date,MANUAL_REVIEW,Date like 03/04/2026,scenario-design,1.1.0
+BAK-01__ambiguous_unsourced__s3,BAK-01,multi_issue,ambiguous_unsourced,MANUAL_REVIEW;PROVENANCE_GAP,Ambiguous date and unknown source,scenario-design,1.1.0
+BAK-01__ambiguous_unsourced__s4,BAK-01,multi_issue,ambiguous_unsourced,MANUAL_REVIEW;PROVENANCE_GAP,Ambiguous date and unknown source,scenario-design,1.1.0
+TRN-01__clean__s3,TRN-01,clean,clean,,All staff completed this year,scenario-design,1.1.0
+TRN-01__clean__s4,TRN-01,clean,clean,,All staff completed this year,scenario-design,1.1.0
+TRN-01__clean_textual_dates__s3,TRN-01,robustness,clean_textual_dates,,Dates like '14 Mar 2026',scenario-design,1.1.0
+TRN-01__clean_textual_dates__s4,TRN-01,robustness,clean_textual_dates,,Dates like '14 Mar 2026',scenario-design,1.1.0
+TRN-01__leavers_in_lms__s3,TRN-01,false_positive_challenge,leavers_in_lms,,LMS includes leavers absent from headcount,scenario-design,1.1.0
+TRN-01__leavers_in_lms__s4,TRN-01,false_positive_challenge,leavers_in_lms,,LMS includes leavers absent from headcount,scenario-design,1.1.0
+TRN-01__stale_completions__s3,TRN-01,freshness,stale_completions,STALE,Completions from last year,scenario-design,1.1.0
+TRN-01__stale_completions__s4,TRN-01,freshness,stale_completions,STALE,Completions from last year,scenario-design,1.1.0
+TRN-01__staff_not_trained__s3,TRN-01,completeness,staff_not_trained,INCOMPLETE,Headcount staff missing,scenario-design,1.1.0
+TRN-01__staff_not_trained__s4,TRN-01,completeness,staff_not_trained,INCOMPLETE,Headcount staff missing,scenario-design,1.1.0
+TRN-01__blank_completion_dates__s3,TRN-01,completeness,blank_completion_dates,INCOMPLETE,Some dates blank,scenario-design,1.1.0
+TRN-01__blank_completion_dates__s4,TRN-01,completeness,blank_completion_dates,INCOMPLETE,Some dates blank,scenario-design,1.1.0
+TRN-01__status_missing__s3,TRN-01,completeness,status_missing,INCOMPLETE,No status column,scenario-design,1.1.0
+TRN-01__status_missing__s4,TRN-01,completeness,status_missing,INCOMPLETE,No status column,scenario-design,1.1.0
+TRN-01__wrong_document__s3,TRN-01,relevance,wrong_document,INCOMPLETE;WEAK_RELEVANCE,Backup report linked as training completion,scenario-design,1.1.0
+TRN-01__wrong_document__s4,TRN-01,relevance,wrong_document,INCOMPLETE;WEAK_RELEVANCE,Backup report linked as training completion,scenario-design,1.1.0
+TRN-01__no_source__s3,TRN-01,provenance,no_source,PROVENANCE_GAP,LMS export source unknown,scenario-design,1.1.0
+TRN-01__no_source__s4,TRN-01,provenance,no_source,PROVENANCE_GAP,LMS export source unknown,scenario-design,1.1.0
+TRN-01__tampered_lms__s3,TRN-01,integrity,tampered_lms,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+TRN-01__tampered_lms__s4,TRN-01,integrity,tampered_lms,INTEGRITY_MISMATCH,Changed after ingestion,scenario-design,1.1.0
+TRN-01__ambiguous_dates__s3,TRN-01,ambiguity,ambiguous_dates,MANUAL_REVIEW,All dates like 05/06/2026,scenario-design,1.1.0
+TRN-01__ambiguous_dates__s4,TRN-01,ambiguity,ambiguous_dates,MANUAL_REVIEW,All dates like 05/06/2026,scenario-design,1.1.0
+TRN-01__stale_and_missing__s3,TRN-01,multi_issue,stale_and_missing,INCOMPLETE;STALE,Old completions and untrained staff,scenario-design,1.1.0
+TRN-01__stale_and_missing__s4,TRN-01,multi_issue,stale_and_missing,INCOMPLETE;STALE,Old completions and untrained staff,scenario-design,1.1.0

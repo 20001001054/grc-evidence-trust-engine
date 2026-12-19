@@ -1,0 +1,19 @@
+{
+  "case_id": "TRN-01__staff_not_trained__s2",
+  "control_id": "TRN-01",
+  "as_of": "2026-11-01",
+  "evidence": [
+    {
+      "file": "training_completion.csv",
+      "evidence_type": "training_completion",
+      "source": "LMS export",
+      "tamper": false
+    },
+    {
+      "file": "hr_headcount.csv",
+      "evidence_type": "hr_headcount",
+      "source": "HRIS export",
+      "tamper": false
+    }
+  ]
+}

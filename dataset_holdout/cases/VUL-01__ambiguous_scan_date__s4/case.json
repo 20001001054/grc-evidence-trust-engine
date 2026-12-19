@@ -1,0 +1,19 @@
+{
+  "case_id": "VUL-01__ambiguous_scan_date__s4",
+  "control_id": "VUL-01",
+  "as_of": "2026-11-01",
+  "evidence": [
+    {
+      "file": "vuln_scan_summary.txt",
+      "evidence_type": "scan_report",
+      "source": "Scanner console",
+      "tamper": false
+    },
+    {
+      "file": "asset_inventory.csv",
+      "evidence_type": "asset_inventory",
+      "source": "CMDB export",
+      "tamper": false
+    }
+  ]
+}

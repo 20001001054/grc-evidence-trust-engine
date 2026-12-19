@@ -1,0 +1,8 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.amira0,Global Admin,Entra ID,A. Reyes,S. Novak,2026-10-19,remove
+adm.sana1,Domain Admin,AD,A. Reyes,S. Novak,2026-10-19,retain
+adm.quinn2,Domain Admin,AD,A. Reyes,S. Novak,2026-10-19,retain
+adm.wen3,Global Admin,Entra ID,A. Reyes,S. Novak,2026-10-19,retain
+adm.lena4,Global Admin,Entra ID,A. Reyes,S. Novak,2026-10-19,retain
+adm.omar5,Domain Admin,AD,A. Reyes,S. Novak,2026-10-19,retain
+adm.jo6,Global Admin,Entra ID,A. Reyes,S. Novak,2026-10-19,retain

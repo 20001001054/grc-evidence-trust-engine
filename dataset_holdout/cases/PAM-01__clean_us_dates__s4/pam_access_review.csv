@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.jo0,Global Admin,Entra ID,K. Ito,L. Okafor,"October 20, 2026",retain
+adm.sana1,Global Admin,Entra ID,K. Ito,L. Okafor,"October 20, 2026",retain
+adm.uma2,Domain Admin,AD,K. Ito,L. Okafor,"October 20, 2026",retain
+adm.farah3,Domain Admin,AD,K. Ito,L. Okafor,"October 20, 2026",retain
+adm.uma4,Global Admin,Entra ID,K. Ito,L. Okafor,"October 20, 2026",retain
+adm.pia5,Global Admin,Entra ID,K. Ito,L. Okafor,"October 20, 2026",retain

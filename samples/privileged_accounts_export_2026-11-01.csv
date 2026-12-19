@@ -1,0 +1,5 @@
+account,role,system,status,last_login
+adm.jsmith,Domain Admin,AD,active,2026-10-30
+adm.kwong,Domain Admin,AD,active,2026-10-29
+svc.backup,Backup Operator,AD,active,2026-11-01
+adm.mgarcia,Global Admin,Entra ID,active,2026-10-31

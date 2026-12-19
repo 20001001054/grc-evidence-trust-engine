@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.dara0,Domain Admin,AD,R. Patel,A. Reyes,05/09/2026,retain
+adm.uma1,Domain Admin,AD,R. Patel,A. Reyes,05/09/2026,retain
+adm.kofi2,Domain Admin,AD,R. Patel,A. Reyes,05/09/2026,retain
+adm.zane3,Global Admin,Entra ID,R. Patel,A. Reyes,05/09/2026,retain
+adm.gus4,Global Admin,Entra ID,R. Patel,A. Reyes,05/09/2026,retain
+adm.mo5,Global Admin,Entra ID,R. Patel,A. Reyes,05/09/2026,retain

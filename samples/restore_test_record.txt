@@ -1,0 +1,5 @@
+Restore Test Record
+System: Finance file server (FS-02)
+Test date: 03/04/2026
+Result: Successful restore of 3 sampled folders
+Approver: D. Mensah

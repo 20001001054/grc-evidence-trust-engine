@@ -1,0 +1,6 @@
+Username,role,system,Reviewed By,Authoriser,Reviewed On,Reviewer Decision
+adm.tom0,Domain Admin,AD,S. Novak,A. Reyes,2026-09-17,remove
+adm.gus1,Domain Admin,AD,S. Novak,A. Reyes,2026-09-17,Retain
+adm.zane2,Domain Admin,AD,S. Novak,A. Reyes,2026-09-17,Retain
+adm.nia3,Domain Admin,AD,S. Novak,A. Reyes,2026-09-17,Retain
+adm.amira4,Global Admin,Entra ID,S. Novak,A. Reyes,2026-09-17,Retain

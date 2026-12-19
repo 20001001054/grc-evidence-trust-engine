@@ -1,0 +1,8 @@
+account,role,system,reviewer,review_date,decision
+adm.hana0,Domain Admin,AD,S. Novak,2026-10-20,retain
+adm.chen1,Domain Admin,AD,S. Novak,2026-10-20,retain
+adm.jo2,Global Admin,Entra ID,S. Novak,2026-10-20,retain
+adm.eli3,Global Admin,Entra ID,S. Novak,2026-10-20,retain
+adm.ben4,Domain Admin,AD,S. Novak,2026-10-20,retain
+adm.ben5,Domain Admin,AD,S. Novak,2026-10-20,retain
+adm.gus6,Global Admin,Entra ID,S. Novak,2026-10-20,retain

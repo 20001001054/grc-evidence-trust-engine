@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.jo0,Global Admin,Entra ID,R. Patel,L. Okafor,2026-10-19,retain
+adm.hana1,Global Admin,Entra ID,R. Patel,L. Okafor,2026-10-19,retain
+adm.ivan2,Domain Admin,AD,R. Patel,L. Okafor,2026-10-19,retain
+adm.gus3,Global Admin,Entra ID,R. Patel,L. Okafor,2026-10-19,retain
+adm.gus4,Global Admin,Entra ID,R. Patel,L. Okafor,2026-10-19,retain
+adm.zane5,Domain Admin,AD,R. Patel,L. Okafor,2026-10-19,retain

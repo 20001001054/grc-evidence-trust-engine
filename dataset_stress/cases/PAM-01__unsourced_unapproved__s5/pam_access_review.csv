@@ -1,0 +1,8 @@
+Username,role,system,Reviewed By,Approved By,Review Date,Reviewer Decision
+adm.pia0,Domain Admin,AD,L. Okafor,,2026-09-24,Retain
+adm.kofi1,Domain Admin,AD,L. Okafor,,2026-09-24,Retain
+adm.sana2,Domain Admin,AD,L. Okafor,,2026-09-24,Retain
+adm.jo3,Global Admin,Entra ID,L. Okafor,,2026-09-24,Retain
+adm.omar4,Global Admin,Entra ID,L. Okafor,,2026-09-24,Retain
+adm.zane5,Global Admin,Entra ID,L. Okafor,,2026-09-24,Retain
+adm.uma6,Global Admin,Entra ID,L. Okafor,,2026-09-24,Retain

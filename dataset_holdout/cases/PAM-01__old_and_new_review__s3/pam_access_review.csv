@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.quinn0,Global Admin,Entra ID,L. Okafor,S. Novak,2026-09-19,retain
+adm.ben1,Global Admin,Entra ID,L. Okafor,S. Novak,2026-09-19,retain
+adm.tom2,Domain Admin,AD,L. Okafor,S. Novak,2026-09-19,retain
+adm.uma3,Domain Admin,AD,L. Okafor,S. Novak,2026-09-19,retain
+adm.lena4,Global Admin,Entra ID,L. Okafor,S. Novak,2026-09-19,retain
+adm.ivan5,Domain Admin,AD,L. Okafor,S. Novak,2026-09-19,retain

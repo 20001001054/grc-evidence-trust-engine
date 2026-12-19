@@ -1,0 +1,220 @@
+# Curated control catalogue for the GRC Evidence Trust Engine (MVP).
+#
+# Control objectives below are the project's OWN concise summaries. They are
+# not reproductions of ISO/IEC 27001:2022 text. Check every reference against a
+# legitimate copy of the standard before relying on the mapping.
+#
+# Fields
+#   review_frequency_days  how old the newest evidence may be before it is stale
+#   criticality            low | medium | high  (feeds triage severity later)
+#   keywords               terms used by the simple baseline and relevance hints
+#   evidence_requirements  what an auditor expects to see; `mandatory: true`
+#                          means missing it can raise a critical review flag
+catalogue_version: "1.0.0"
+framework: "ISO/IEC 27001:2022 Annex A"
+secondary_framework: "NIST CSF 2.0 (optional cross-reference)"
+
+controls:
+  - control_id: PAM-01
+    title: Privileged access is reviewed quarterly
+    framework_refs: ["A.8.2", "A.5.18"]
+    nist_csf_refs: ["PR.AA-05"]
+    owner: IT Security Manager
+    criticality: high
+    review_frequency_days: 92
+    objective: >
+      Accounts with administrative or elevated rights are reviewed at least
+      once per quarter by an accountable approver, and inappropriate access is
+      removed.
+    keywords: [privileged, admin, administrator, access review, elevated, root, entitlement]
+    evidence_requirements:
+      - evidence_type: access_review
+        description: Completed privileged access review for the current quarter
+        required_fields: [reviewer, approver, review_date, population, decision]
+        mandatory: true
+      - evidence_type: account_export
+        description: System-generated export of current privileged accounts
+        required_fields: [account, role, status]
+        mandatory: true
+      - evidence_type: policy
+        description: Access control policy stating review frequency
+        required_fields: [version, owner, approval_date]
+        mandatory: false
+        max_age_days: 366
+    consistency_checks:
+      - check: reconciliation
+        reference_type: account_export
+        reviewed_type: access_review
+        key_field: account
+        active_field: status
+        active_values: [active, enabled]
+        decision_field: decision
+        removal_values: [remove, revoke, disable, removed]
+        issue_type: CONTRADICTION
+    limitations: >
+      A completed review sheet does not prove removals were actioned; compare
+      with a later account export.
+
+  - control_id: LOG-01
+    title: Security event logging is enabled and retained
+    framework_refs: ["A.8.15"]
+    nist_csf_refs: ["PR.PS-04"]
+    owner: Infrastructure Lead
+    criticality: medium
+    review_frequency_days: 92
+    objective: >
+      In-scope systems generate security event logs, logs are forwarded to a
+      central store, and retention meets the defined period.
+    keywords: [log, logging, siem, retention, audit log, event]
+    evidence_requirements:
+      - evidence_type: log_configuration
+        description: Configuration export or screenshot of log forwarding and retention
+        required_fields: [system, retention_days, destination]
+        mandatory: true
+      - evidence_type: policy
+        description: Logging standard defining retention period
+        required_fields: [version, owner, approval_date]
+        mandatory: false
+        max_age_days: 366
+    limitations: Configuration evidence shows design, not that every event type was captured.
+
+  - control_id: MON-01
+    title: Security alerts are monitored and triaged
+    framework_refs: ["A.8.16"]
+    nist_csf_refs: ["DE.CM-01", "DE.AE-02"]
+    owner: SOC Lead
+    criticality: medium
+    review_frequency_days: 31
+    objective: >
+      Security alerts are reviewed within a defined time, triage outcomes are
+      recorded, and escalations follow the incident process.
+    keywords: [alert, monitoring, triage, soc, incident, ticket]
+    evidence_requirements:
+      - evidence_type: alert_log
+        description: Alert or ticket export for the review period with triage outcome
+        required_fields: [alert_id, raised_at, triaged_at, outcome]
+        mandatory: true
+    limitations: A ticket export may omit alerts that never generated a ticket.
+
+  - control_id: VUL-01
+    title: Vulnerability scans run monthly across in-scope assets
+    framework_refs: ["A.8.8"]
+    nist_csf_refs: ["ID.RA-01"]
+    owner: Vulnerability Management Lead
+    criticality: high
+    review_frequency_days: 31
+    objective: >
+      Authenticated vulnerability scans run at least monthly against the
+      defined asset scope and results are retained.
+    keywords: [vulnerability, scan, cve, cvss, nessus, qualys, asset]
+    evidence_requirements:
+      - evidence_type: scan_report
+        description: Scan summary for the most recent month
+        required_fields: [scan_date, assets_scanned, scope]
+        mandatory: true
+      - evidence_type: asset_inventory
+        description: Asset inventory used to confirm scan coverage
+        required_fields: [asset, owner]
+        mandatory: false
+        max_age_days: 92
+    consistency_checks:
+      - check: coverage_count
+        statement_type: scan_report
+        statement_field: assets_scanned
+        inventory_type: asset_inventory
+    limitations: Scan coverage can only be judged against an accurate asset inventory.
+
+  - control_id: VUL-02
+    title: Critical vulnerabilities are remediated within SLA
+    framework_refs: ["A.8.8"]
+    nist_csf_refs: ["ID.RA-06", "PR.PS-02"]
+    owner: Vulnerability Management Lead
+    criticality: high
+    review_frequency_days: 31
+    objective: >
+      Critical and high findings are tracked to closure within the agreed
+      remediation timeframe, or have an approved exception.
+    keywords: [remediation, patch, sla, critical, exception, closed]
+    evidence_requirements:
+      - evidence_type: remediation_tracker
+        description: Tracker listing findings, severity, due date and closure date
+        required_fields: [finding_id, severity, opened, due, status]
+        mandatory: true
+      - evidence_type: exception_register
+        description: Approved risk exceptions for overdue findings
+        required_fields: [finding_id, approver, expiry]
+        mandatory: false
+    limitations: Closure dates are self-reported unless confirmed by a re-scan.
+
+  - control_id: BAK-01
+    title: Backups are taken and restores are tested
+    framework_refs: ["A.8.13"]
+    nist_csf_refs: ["PR.DS-11"]
+    owner: Infrastructure Lead
+    criticality: high
+    review_frequency_days: 183
+    objective: >
+      Backups of critical systems complete on schedule and a restore test is
+      performed and documented at least every six months.
+    keywords: [backup, restore, recovery, snapshot, rto, rpo]
+    evidence_requirements:
+      - evidence_type: backup_job_report
+        description: Backup job success report for the period
+        required_fields: [system, job_date, status]
+        mandatory: true
+      - evidence_type: restore_test
+        description: Signed-off restore test record
+        required_fields: [system, test_date, result, approver]
+        mandatory: true
+    limitations: Successful backup jobs do not prove data is restorable.
+
+  - control_id: TRN-01
+    title: Staff complete annual security awareness training
+    framework_refs: ["A.6.3"]
+    nist_csf_refs: ["PR.AT-01"]
+    owner: HR / Security Awareness Lead
+    criticality: medium
+    review_frequency_days: 366
+    objective: >
+      All in-scope staff complete security awareness training each year and
+      non-completion is followed up.
+    keywords: [training, awareness, completion, phishing, course, employee]
+    evidence_requirements:
+      - evidence_type: training_completion
+        description: LMS completion export covering the staff population
+        required_fields: [employee, course, completed_on, status]
+        mandatory: true
+      - evidence_type: hr_headcount
+        description: HR headcount used to confirm population coverage
+        required_fields: [employee, department]
+        mandatory: false
+        max_age_days: 92
+    consistency_checks:
+      - check: reconciliation
+        reference_type: hr_headcount
+        reviewed_type: training_completion
+        key_field: employee
+        issue_type: INCOMPLETE
+    limitations: Completion records show attendance, not understanding.
+
+  - control_id: SUP-01
+    title: Supplier security is assessed and reviewed annually
+    framework_refs: ["A.5.19", "A.5.22"]
+    nist_csf_refs: ["GV.SC-07"]
+    owner: Procurement / Third-Party Risk Lead
+    criticality: medium
+    review_frequency_days: 366
+    objective: >
+      Suppliers handling organisational data receive a security assessment
+      before onboarding and are reviewed at least annually.
+    keywords: [supplier, vendor, third party, assessment, questionnaire, soc 2]
+    evidence_requirements:
+      - evidence_type: supplier_register
+        description: Register of suppliers with risk tier and last review date
+        required_fields: [supplier, tier, last_review]
+        mandatory: true
+      - evidence_type: supplier_assessment
+        description: Completed assessment for a sampled supplier
+        required_fields: [supplier, assessor, assessment_date, outcome]
+        mandatory: true
+    limitations: Questionnaire answers are supplier-asserted unless independently verified.

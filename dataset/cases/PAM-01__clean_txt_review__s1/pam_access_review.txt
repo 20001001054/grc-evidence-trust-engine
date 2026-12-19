@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewer: D. Mensah
+Approver: A. Reyes
+Review date: 2026-09-14
+Population: 6 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.lena0, adm.rui1, adm.vik2, adm.zane3, adm.amira4, adm.wen5

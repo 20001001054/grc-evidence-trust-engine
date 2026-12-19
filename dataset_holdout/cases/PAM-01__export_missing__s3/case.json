@@ -1,0 +1,19 @@
+{
+  "case_id": "PAM-01__export_missing__s3",
+  "control_id": "PAM-01",
+  "as_of": "2026-11-01",
+  "evidence": [
+    {
+      "file": "pam_access_review.csv",
+      "evidence_type": "access_review",
+      "source": "IAM review workflow",
+      "tamper": false
+    },
+    {
+      "file": "access_control_policy.docx",
+      "evidence_type": "policy",
+      "source": "Policy library",
+      "tamper": false
+    }
+  ]
+}

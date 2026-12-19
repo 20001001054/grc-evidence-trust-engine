@@ -1,0 +1,8 @@
+Username,role,system,Reviewed By,Approved By,Reviewed On,Reviewer Decision
+adm.hana0,Domain Admin,AD,R. Patel,L. Okafor,2026-09-13,Retain
+adm.farah1,Domain Admin,AD,R. Patel,L. Okafor,2026-09-13,Retain
+adm.wen2,Domain Admin,AD,R. Patel,L. Okafor,2026-09-13,Retain
+adm.chen3,Global Admin,Entra ID,R. Patel,L. Okafor,2026-09-13,Retain
+adm.wen4,Global Admin,Entra ID,R. Patel,L. Okafor,2026-09-13,Retain
+adm.chen5,Domain Admin,AD,R. Patel,L. Okafor,2026-09-13,Retain
+adm.ben6,Domain Admin,AD,R. Patel,L. Okafor,2026-09-13,Retain

@@ -1,0 +1,6 @@
+Monthly Vulnerability Scan Summary
+Scan date: 2026-10-25
+Period: 2026-10-01 to 2026-10-25
+Scope: All production servers
+Assets scanned: 33 of 39
+Critical findings: 1 (tracked in remediation tracker)

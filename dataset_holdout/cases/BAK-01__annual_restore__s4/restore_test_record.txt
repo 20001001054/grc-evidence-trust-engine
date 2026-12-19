@@ -1,0 +1,6 @@
+Restore Test Record
+System: MAIL-01
+Test date: 2026-08-13
+Result: Successful restore of 4 sampled folders
+Approver: S. Novak
+Restore tests are performed annually.

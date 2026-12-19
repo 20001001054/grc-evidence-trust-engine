@@ -1,0 +1,7 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.rui0,Domain Admin,AD,A. Reyes,D. Mensah,2026-10-13,retain
+adm.vik1,Domain Admin,AD,A. Reyes,D. Mensah,2026-10-13,
+adm.farah2,Domain Admin,AD,A. Reyes,D. Mensah,2026-10-13,retain
+adm.sana3,Domain Admin,AD,A. Reyes,D. Mensah,2026-10-13,
+adm.zane4,Domain Admin,AD,A. Reyes,D. Mensah,2026-10-13,retain
+adm.pia5,Global Admin,Entra ID,A. Reyes,D. Mensah,2026-10-13,

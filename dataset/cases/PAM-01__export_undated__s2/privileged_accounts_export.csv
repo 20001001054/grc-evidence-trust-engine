@@ -1,0 +1,5 @@
+account,role,system,status
+adm.ben0,Domain Admin,AD,active
+adm.nia1,Global Admin,Entra ID,active
+adm.lena2,Global Admin,Entra ID,active
+adm.ben3,Domain Admin,AD,active

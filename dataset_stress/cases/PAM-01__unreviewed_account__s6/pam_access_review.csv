@@ -1,0 +1,8 @@
+Account Name,role,system,Reviewed By,Approved By,Review Date,Reviewer Decision
+adm.tom0,Global Admin,Entra ID,K. Ito,L. Okafor,2026-09-18,Retain
+adm.dara1,Domain Admin,AD,K. Ito,L. Okafor,2026-09-18,Retain
+adm.farah2,Domain Admin,AD,K. Ito,L. Okafor,2026-09-18,Retain
+adm.farah3,Global Admin,Entra ID,K. Ito,L. Okafor,2026-09-18,Retain
+adm.dara4,Global Admin,Entra ID,K. Ito,L. Okafor,2026-09-18,Retain
+adm.wen5,Domain Admin,AD,K. Ito,L. Okafor,2026-09-18,Retain
+adm.chen6,Domain Admin,AD,K. Ito,L. Okafor,2026-09-18,Retain

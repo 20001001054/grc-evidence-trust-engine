@@ -1,0 +1,6 @@
+Restore Test Record
+System: FS-01
+Date of test: 2026-08-31
+Result: Successful restore of 4 sampled folders
+Approved by: A. Reyes
+Restore tests are performed annually.

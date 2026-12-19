@@ -1,0 +1,60 @@
+# Evidence-quality issue taxonomy and provisional triage settings.
+# Weights and thresholds are DESIGN CHOICES to be calibrated against the
+# labelled dataset (roadmap section 6). They are not industry standards.
+taxonomy_version: "1.1.0"
+
+dimensions:
+  freshness:    {weight: 0.20, question: "Is the evidence current for the period being assessed?"}
+  relevance:    {weight: 0.25, question: "Does the artefact support this specific control claim?"}
+  completeness: {weight: 0.20, question: "Are the required elements present?"}
+  consistency:  {weight: 0.20, question: "Does this evidence conflict with related records?"}
+  provenance:   {weight: 0.15, question: "Can the source and post-ingestion integrity be traced?"}
+
+issue_types:
+  - id: STALE
+    dimension: freshness
+    label: Stale evidence
+    description: Newest evidence date or coverage period falls outside the control review window.
+  - id: INCOMPLETE
+    dimension: completeness
+    label: Incomplete evidence
+    description: A required field, approval, period or population is missing.
+  - id: CONTRADICTION
+    dimension: consistency
+    label: Potential contradiction
+    description: Two sources disagree on a value or claim; both sources are shown.
+  - id: WEAK_RELEVANCE
+    dimension: relevance
+    label: Weak relevance
+    description: The artefact does not appear to support the specific control claim.
+  - id: PROVENANCE_GAP
+    dimension: provenance
+    label: Provenance gap
+    description: Source system, author, collection time or approval trail is unknown.
+  - id: INTEGRITY_MISMATCH
+    dimension: provenance
+    label: Post-ingestion integrity mismatch
+    description: Stored bytes no longer match the SHA-256 hash recorded at ingestion.
+  - id: MANUAL_REVIEW
+    dimension: null
+    label: Manual review required
+    description: Extraction failed or the input is ambiguous; the engine declines to conclude.
+
+severities:
+  - {id: informational, rank: 0}
+  - {id: needs_review,  rank: 1}
+  - {id: high_priority, rank: 2}
+  - {id: critical,      rank: 3}
+
+triage_bands:
+  - {min: 80, label: Stronger evidence profile}
+  - {min: 60, label: Needs review}
+  - {min: 0,  label: Weak evidence profile}
+
+# Score caps (added in 1.1.0). The dimension average alone let a control with a
+# critical flag (e.g. a missing mandatory document) outscore a control that only
+# needed review, which contradicts "lower score = review sooner". An unresolved
+# finding at these severities now caps the overall triage score.
+score_caps:
+  critical: 39        # always below every other band
+  high_priority: 79   # never shown in the 'Stronger evidence profile' range

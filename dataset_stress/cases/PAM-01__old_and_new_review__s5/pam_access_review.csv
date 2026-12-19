@@ -1,0 +1,7 @@
+Account Name,role,system,Reviewed By,Authoriser,Review Date,Reviewer Decision
+adm.sana0,Domain Admin,AD,D. Mensah,K. Ito,2026-09-28,Retain
+adm.chen1,Global Admin,Entra ID,D. Mensah,K. Ito,2026-09-28,Retain
+adm.amira2,Domain Admin,AD,D. Mensah,K. Ito,2026-09-28,Retain
+adm.sana3,Global Admin,Entra ID,D. Mensah,K. Ito,2026-09-28,Retain
+adm.jo4,Domain Admin,AD,D. Mensah,K. Ito,2026-09-28,Retain
+adm.lena5,Global Admin,Entra ID,D. Mensah,K. Ito,2026-09-28,Retain

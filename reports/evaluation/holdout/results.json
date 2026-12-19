@@ -1,0 +1,320 @@
+{
+  "dataset_version": "1.1.0",
+  "cases": 136,
+  "rule_version": "rules-1.1.0",
+  "model_version": "tfidf-relevance-1.1.0",
+  "systems": {
+    "baseline": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 0.306,
+          "recall": 1.0,
+          "f1": 0.468,
+          "support": 22,
+          "predicted": 72
+        },
+        "INCOMPLETE": {
+          "precision": 0.667,
+          "recall": 0.111,
+          "f1": 0.19,
+          "support": 36,
+          "predicted": 6
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.222,
+          "recall": 1.0,
+          "f1": 0.364,
+          "support": 8,
+          "predicted": 36
+        },
+        "PROVENANCE_GAP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "MANUAL_REVIEW": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 12,
+          "predicted": 0
+        }
+      },
+      "micro": {
+        "precision": 0.298,
+        "recall": 0.298,
+        "f1": 0.298
+      },
+      "macro_f1": 0.146,
+      "clean_cases": 42,
+      "clean_cases_flagged": 26,
+      "false_positive_rate_clean": 0.619,
+      "exact_match_rate": 0.191,
+      "exact_match_by_family": {
+        "ambiguity": "0/10",
+        "clean": "4/8",
+        "completeness": "0/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "4/12",
+        "freshness": "8/12",
+        "integrity": "0/8",
+        "multi_issue": "0/10",
+        "provenance": "0/10",
+        "relevance": "2/8",
+        "robustness": "8/22"
+      }
+    },
+    "rules_only": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 0.778,
+          "f1": 0.875,
+          "support": 36,
+          "predicted": 28
+        },
+        "CONTRADICTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14,
+          "predicted": 0
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 0.737,
+        "f1": 0.848
+      },
+      "macro_f1": 0.696,
+      "clean_cases": 42,
+      "clean_cases_flagged": 0,
+      "false_positive_rate_clean": 0.0,
+      "exact_match_rate": 0.779,
+      "exact_match_by_family": {
+        "ambiguity": "10/10",
+        "clean": "8/8",
+        "completeness": "20/24",
+        "consistency": "0/12",
+        "false_positive_challenge": "12/12",
+        "freshness": "12/12",
+        "integrity": "8/8",
+        "multi_issue": "4/10",
+        "provenance": "10/10",
+        "relevance": "0/8",
+        "robustness": "22/22"
+      },
+      "findings_total": 98,
+      "source_grounding_rate": 1.0
+    },
+    "rules+consistency": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 36,
+          "predicted": 36
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted": 0
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 0.93,
+        "f1": 0.964
+      },
+      "macro_f1": 0.857,
+      "clean_cases": 42,
+      "clean_cases_flagged": 0,
+      "false_positive_rate_clean": 0.0,
+      "exact_match_rate": 0.941,
+      "exact_match_by_family": {
+        "ambiguity": "10/10",
+        "clean": "8/8",
+        "completeness": "24/24",
+        "consistency": "12/12",
+        "false_positive_challenge": "12/12",
+        "freshness": "12/12",
+        "integrity": "8/8",
+        "multi_issue": "10/10",
+        "provenance": "10/10",
+        "relevance": "0/8",
+        "robustness": "22/22"
+      },
+      "findings_total": 124,
+      "source_grounding_rate": 1.0
+    },
+    "full": {
+      "per_issue_type": {
+        "STALE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22,
+          "predicted": 22
+        },
+        "INCOMPLETE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 36,
+          "predicted": 36
+        },
+        "CONTRADICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "WEAK_RELEVANCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "PROVENANCE_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "predicted": 14
+        },
+        "INTEGRITY_MISMATCH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8,
+          "predicted": 8
+        },
+        "MANUAL_REVIEW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12,
+          "predicted": 12
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "macro_f1": 1.0,
+      "clean_cases": 42,
+      "clean_cases_flagged": 0,
+      "false_positive_rate_clean": 0.0,
+      "exact_match_rate": 1.0,
+      "exact_match_by_family": {
+        "ambiguity": "10/10",
+        "clean": "8/8",
+        "completeness": "24/24",
+        "consistency": "12/12",
+        "false_positive_challenge": "12/12",
+        "freshness": "12/12",
+        "integrity": "8/8",
+        "multi_issue": "10/10",
+        "provenance": "10/10",
+        "relevance": "8/8",
+        "robustness": "22/22"
+      },
+      "findings_total": 132,
+      "source_grounding_rate": 1.0
+    }
+  },
+  "full_system_errors": [],
+  "error_counts": {}
+}

@@ -1,0 +1,6 @@
+Restore Test Record
+System: MAIL-01
+Date of test: 2026-02-17
+Result: Successful restore of 4 sampled folders
+Approved by: D. Mensah
+Restore tests are performed every six months.

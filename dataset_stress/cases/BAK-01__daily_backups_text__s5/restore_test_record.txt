@@ -1,0 +1,6 @@
+Restore Test Record
+System: MAIL-01
+Date of test: 2026-09-26
+Result: Successful restore of 5 sampled folders
+Approved by: K. Ito
+Backups run daily; restore tests are performed every six months.

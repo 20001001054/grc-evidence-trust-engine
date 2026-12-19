@@ -1,0 +1,4 @@
+account,role,system,reviewer,approver,review_date,decision
+adm.jsmith,Domain Admin,AD,R. Patel,,2026-09-26,retain
+adm.kwong,Domain Admin,AD,R. Patel,,2026-09-26,retain
+adm.mgarcia,Global Admin,Entra ID,R. Patel,,2026-09-26,retain

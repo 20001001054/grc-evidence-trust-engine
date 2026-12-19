@@ -1,0 +1,8 @@
+Account Name,role,system,Reviewed By,Approved By,Reviewed On,Reviewer Decision
+adm.pia0,Domain Admin,AD,A. Reyes,K. Ito,2026-09-22,Retain
+adm.amira1,Global Admin,Entra ID,A. Reyes,K. Ito,2026-09-22,Retain
+adm.dara2,Domain Admin,AD,A. Reyes,K. Ito,2026-09-22,Retain
+adm.nia3,Global Admin,Entra ID,A. Reyes,K. Ito,2026-09-22,Retain
+adm.jo4,Domain Admin,AD,A. Reyes,K. Ito,2026-09-22,Retain
+adm.wen5,Domain Admin,AD,A. Reyes,K. Ito,2026-09-22,Retain
+adm.chen6,Domain Admin,AD,A. Reyes,K. Ito,2026-09-22,Retain

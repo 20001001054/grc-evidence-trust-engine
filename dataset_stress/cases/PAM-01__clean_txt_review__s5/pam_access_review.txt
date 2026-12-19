@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewed by: L. Okafor
+Authorised by: S. Novak
+Review date: 2026-09-27
+Population: 7 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.jo0, adm.vik1, adm.gus2, adm.nia3, adm.ivan4, adm.dara5, adm.hana6

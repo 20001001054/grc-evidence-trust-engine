@@ -1,0 +1,8 @@
+Privileged Access Review
+Systems: AD, Entra ID
+Reviewed by: D. Mensah
+Authorised by: K. Ito
+Review date: 2026-04-22
+Population: 6 privileged accounts
+Decision: all access retained
+Accounts reviewed: adm.lena0, adm.omar1, adm.sana2, adm.vik3, adm.yara4, adm.dara5

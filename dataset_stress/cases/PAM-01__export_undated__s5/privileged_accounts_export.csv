@@ -1,0 +1,8 @@
+Account Name,role,system,Account State
+adm.hana0,Domain Admin,AD,Active
+adm.farah1,Domain Admin,AD,Active
+adm.wen2,Domain Admin,AD,Active
+adm.chen3,Global Admin,Entra ID,Active
+adm.wen4,Global Admin,Entra ID,Active
+adm.chen5,Domain Admin,AD,Active
+adm.ben6,Domain Admin,AD,Active
